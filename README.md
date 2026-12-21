@@ -5,7 +5,7 @@
 
   Browse matrimonial profiles, save favorites, and manage your own biodata in Bangla.
 
-  **[Download Android APK · 1.0.6](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.6/ordhangini-7.apk)**
+  **[Download Android APK · 1.0.7](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.7/ordhangini-8.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
@@ -16,13 +16,15 @@
 2. Open the downloaded file. If Android asks for permission, allow installation from the browser or file manager you used. You can turn this permission off afterward.
 3. Tap **Install** for a new installation or **Update** to keep your existing app data.
 
-**Upgrading from 1.0.5?** Install the APK from this page once. Starting with 1.0.6, Ordhangini checks GitHub for updates inside the app. You can install an update, postpone it, or skip that version. To check manually, open **Settings → About**.
+**Already on 1.0.6?** Open **Settings → About** and check for updates if the automatic prompt has not appeared. On 1.0.5 or earlier, install the APK from this page once.
+
+Starting with 1.0.7, Ordhangini checks GitHub when you open the app, including on the Welcome screen. You can install a newer version, postpone the reminder for one day, or skip that version.
 
 ## Choose the right file
 
 | File | Purpose |
 | --- | --- |
-| `ordhangini-7.apk` | Android installer for version 1.0.6 |
+| `ordhangini-8.apk` | Android installer for version 1.0.7 |
 | `latest.json` | Update information used by the app |
 | Source code archives | GitHub snapshots of this distribution repository |
 
