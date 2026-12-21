@@ -1,0 +1,39 @@
+name: Attach verified Android files to draft release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['assets/latest.json', '.github/workflows/attach.yml']
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify checksum, package, version and signing identity
+        run: |
+          set -euo pipefail
+          code=$(jq -er '.code' assets/latest.json)
+          version=$(jq -er '.name' assets/latest.json)
+          checksum=$(jq -er '.sha256' assets/latest.json)
+          [[ $code =~ ^[1-9][0-9]*$ && $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && $checksum =~ ^[a-f0-9]{64}$ ]]
+          file="assets/ordhangini-$code.apk"
+          echo "$checksum  $file" | sha256sum -c -
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/apksigner" verify --print-certs "$file" > "$RUNNER_TEMP/cert"
+          grep -Fxi "Signer #1 certificate SHA-256 digest: 17d16c3310923ce6714f7e75d9b10c788f8ee3ddfb49e6d3aaad0ebd152b2177" "$RUNNER_TEMP/cert"
+          "$tools/aapt" dump badging "$file" > "$RUNNER_TEMP/package"
+          grep -F "package: name='com.sidq.ordhangini' versionCode='$code' versionName='$version'" "$RUNNER_TEMP/package"
+          echo "TAG=v$version" >> "$GITHUB_ENV"
+          echo "APK=$file" >> "$GITHUB_ENV"
+      - name: Attach to an existing draft without replacing files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh release view "$TAG" --json isDraft --jq .isDraft)" = true
+          gh release upload "$TAG" "$APK" assets/latest.json
