@@ -23,10 +23,14 @@ jobs:
           [[ $code =~ ^[1-9][0-9]*$ && $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && $checksum =~ ^[a-f0-9]{64}$ ]]
           file="assets/ordhangini-$code.apk"
           echo "$checksum  $file" | sha256sum -c -
-          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          "$tools/apksigner" verify --print-certs "$file" > "$RUNNER_TEMP/cert"
+          tools="$ANDROID_HOME/build-tools/36.0.0"
+          if [[ ! -x "$tools/apksigner" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0"
+          fi
+          "$tools/apksigner" verify --print-certs "$file" | tee "$RUNNER_TEMP/cert"
           grep -Fxi "Signer #1 certificate SHA-256 digest: 17d16c3310923ce6714f7e75d9b10c788f8ee3ddfb49e6d3aaad0ebd152b2177" "$RUNNER_TEMP/cert"
           "$tools/aapt" dump badging "$file" > "$RUNNER_TEMP/package"
+          head -1 "$RUNNER_TEMP/package"
           grep -F "package: name='com.sidq.ordhangini' versionCode='$code' versionName='$version'" "$RUNNER_TEMP/package"
           echo "TAG=v$version" >> "$GITHUB_ENV"
           echo "APK=$file" >> "$GITHUB_ENV"
