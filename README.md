@@ -5,7 +5,7 @@
 
   Browse matrimonial profiles, save favorites, and manage your own biodata in Bangla.
 
-  **[Download Android APK · 1.0.7](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.7/ordhangini-8.apk)**
+  **[Download Android APK · 1.0.8](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.8/ordhangini-9.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
@@ -24,7 +24,7 @@ Starting with 1.0.7, Ordhangini checks GitHub when you open the app, including o
 
 | File | Purpose |
 | --- | --- |
-| `ordhangini-8.apk` | Android installer for version 1.0.7 |
+| `ordhangini-9.apk` | Android installer for version 1.0.8 |
 | `latest.json` | Update information used by the app |
 | Source code archives | GitHub snapshots of this distribution repository |
 
