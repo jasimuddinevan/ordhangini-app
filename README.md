@@ -5,7 +5,7 @@
 
   Browse matrimonial profiles, save favorites, and manage your own biodata in Bangla.
 
-  **[Download Android APK · 1.0.8](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.8/ordhangini-9.apk)**
+  **[Download Android APK · 1.0.9](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.9/ordhangini-10.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
@@ -24,11 +24,14 @@ Starting with 1.0.7, Ordhangini checks GitHub when you open the app, including o
 
 | File | Purpose |
 | --- | --- |
-| `ordhangini-9.apk` | Android installer for version 1.0.8 |
+| [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.9/ordhangini-10.apk) | All supported devices, 31.10 MB |
+| [ARM64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.9/ordhangini-10-arm64-v8a.apk) | Most recent Android phones, 12.28 MB |
+| [ARM32 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.9/ordhangini-10-armeabi-v7a.apk) | 32-bit ARM phones, 12.10 MB |
+| [x86_64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.9/ordhangini-10-x86_64.apk) | 64-bit Intel or AMD Android devices, 12.53 MB |
 | `latest.json` | Update information used by the app |
 | Source code archives | GitHub snapshots of this distribution repository |
 
-Only the APK is needed on your phone. The [release history](https://github.com/jasimuddinevan/ordhangini-app/releases) lists changes and previous versions.
+Install just one APK. Choose Universal if you are unsure. Starting with 1.0.9, future in-app updates automatically choose a smaller installer when one matches your device. The [release history](https://github.com/jasimuddinevan/ordhangini-app/releases) lists changes and previous versions.
 
 ## Verify a download
 
