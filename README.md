@@ -3,12 +3,18 @@
 
   # Ordhangini for Android
 
-  Browse matrimonial profiles, save favorites, and manage your own biodata in Bangla.
+  Find a life partner with Ordhangini. Browse published biodatas in Bangla, save favorites and manage your own profile.
 
   **[Download Android APK · 1.0.12](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
+
+## What’s new in 1.0.12
+
+- Profile cards and favorites show published names when available. Empty fields stay hidden.
+- Loading placeholders, clearer connection messages and retry buttons make browsing easier on slower networks.
+- Home, Settings and About have been refreshed. The notification badge updates when you return to the app.
 
 ## Install or update
 
@@ -16,9 +22,9 @@
 2. Open the downloaded file. If Android asks for permission, allow installation from the browser or file manager you used. You can turn this permission off afterward.
 3. Tap **Install** for a new installation or **Update** to keep your existing app data.
 
-**Already on 1.0.6?** Open **Settings → About** and check for updates if the automatic prompt has not appeared. On 1.0.5 or earlier, install the APK from this page once.
+**Already installed?** Open **Settings** and tap **Check for updates**. Choose **Update Now** to see download progress, **Later** to postpone the prompt or **Skip** to dismiss this release. Android asks you to confirm installation. Keep the existing app installed to preserve its data.
 
-Starting with 1.0.7, Ordhangini checks GitHub when you open the app, including on the Welcome screen. You can install a newer version, postpone the reminder for one day, or skip that version.
+If your version has no update option, install the [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13.apk) over the existing app. If Android reports a package conflict, contact support before uninstalling.
 
 ## Choose the right file
 
