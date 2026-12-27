@@ -5,16 +5,16 @@
 
   Find a life partner with Ordhangini. Browse published biodatas in Bangla, save favorites and manage your own profile.
 
-  **[Download Android APK · 1.0.12](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13.apk)**
+  **[Download Android APK · 1.0.13](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
 
-## What’s new in 1.0.12
+## What’s new in 1.0.13
 
-- Profile cards and favorites show published names when available. Empty fields stay hidden.
-- Loading placeholders, clearer connection messages and retry buttons make browsing easier on slower networks.
-- Home, Settings and About have been refreshed. The notification badge updates when you return to the app.
+- General settings now group profile details, biodata progress and security actions.
+- The Subscription tab brings together your Connect balance, plan, expiry and receipts.
+- The Account closure tab explains email verification and the final confirmation.
 
 ## Install or update
 
@@ -24,16 +24,16 @@
 
 **Already installed?** Open **Settings** and tap **Check for updates**. Choose **Update Now** to see download progress, **Later** to postpone the prompt or **Skip** to dismiss this release. Android asks you to confirm installation. Keep the existing app installed to preserve its data.
 
-If your version has no update option, install the [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13.apk) over the existing app. If Android reports a package conflict, contact support before uninstalling.
+If your version has no update option, install the [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14.apk) over the existing app. If Android reports a package conflict, contact support before uninstalling.
 
 ## Choose the right file
 
 | File | Purpose |
 | --- | --- |
-| [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13.apk) | All supported devices, 31.31 MB |
-| [ARM64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13-arm64-v8a.apk) | Most recent Android phones, 12.41 MB |
-| [ARM32 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13-armeabi-v7a.apk) | 32-bit ARM phones, 12.22 MB |
-| [x86_64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.12/ordhangini-13-x86_64.apk) | 64-bit Intel or AMD Android devices, 12.65 MB |
+| [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14.apk) | All supported devices, 31.31 MB |
+| [ARM64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14-arm64-v8a.apk) | Most recent Android phones, 12.41 MB |
+| [ARM32 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14-armeabi-v7a.apk) | 32-bit ARM phones, 12.22 MB |
+| [x86_64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.13/ordhangini-14-x86_64.apk) | 64-bit Intel or AMD Android devices, 12.66 MB |
 | `latest.json` | Update information used by the app |
 | Source code archives | GitHub snapshots of this distribution repository |
 
