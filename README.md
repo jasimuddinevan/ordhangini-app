@@ -5,17 +5,17 @@
 
   Find a life partner with Ordhangini. Browse published biodatas in Bangla, save favorites and manage your own profile.
 
-  **[Download Android APK · 1.0.22](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23.apk)**
+  **[Download Android APK · 1.0.23](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24.apk)**
 
   [Latest release](https://github.com/jasimuddinevan/ordhangini-app/releases/latest) · [Website](https://ordhangini.com) · [Support](https://ordhangini.com/contact)
 </div>
 
-## What’s new in 1.0.22
+## What’s new in 1.0.23
 
-- Choose your occupation from a list and fill in your details in three sections. Dropdowns now fit narrow screens.
-- After the welcome tour, open the matching form from a reminder or choose to do it later.
-- Open suggested profiles from a reminder. You can manage local reminders in Settings.
-- Explore premium plans from match results or after reading a biodata.
+- Browse smart matches in the same two-column cards as Home. Tap a card to read the full biodata or the heart to save it.
+- Read the [Privacy Policy](https://ordhangini.com/privacy-policy) and [Terms & Conditions](https://ordhangini.com/terms-condition) from signup, Settings or About without signing in.
+- Matching and premium prompts now have animated icons and buttons that adapt to larger text.
+- Skip and Later now sit side by side below Update Now.
 
 ## Install or update
 
@@ -25,16 +25,16 @@
 
 **Already installed?** Open **Settings** and tap **Check for updates**. Choose **Update Now** to see download progress, **Later** to postpone the prompt or **Skip** to dismiss this release. Android asks you to confirm installation. Keep the existing app installed to preserve its data.
 
-If your version has no update option, install the [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23.apk) over the existing app. If Android reports a package conflict, contact support before uninstalling.
+If your version has no update option, install the [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24.apk) over the existing app. If Android reports a package conflict, contact support before uninstalling.
 
 ## Choose the right file
 
 | File | Purpose |
 | --- | --- |
-| [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23.apk) | All supported devices, 31.24 MB |
-| [ARM64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23-arm64-v8a.apk) | Most recent Android phones, 12.12 MB |
-| [ARM32 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23-armeabi-v7a.apk) | 32-bit ARM phones, 11.95 MB |
-| [x86_64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.22/ordhangini-23-x86_64.apk) | 64-bit Intel or AMD Android devices, 12.37 MB |
+| [Universal APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24.apk) | All supported devices, 31.25 MB |
+| [ARM64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24-arm64-v8a.apk) | Most recent Android phones, 12.12 MB |
+| [ARM32 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24-armeabi-v7a.apk) | 32-bit ARM phones, 11.95 MB |
+| [x86_64 APK](https://github.com/jasimuddinevan/ordhangini-app/releases/download/v1.0.23/ordhangini-24-x86_64.apk) | 64-bit Intel or AMD Android devices, 12.37 MB |
 | `latest.json` | Update information used by the app |
 | Source code archives | GitHub snapshots of this distribution repository |
 
